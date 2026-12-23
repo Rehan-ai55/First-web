@@ -1,0 +1,73 @@
+body{
+  background-image:url(./baneer/background\ img.jpg)!important;
+}
+* {
+      font-family: "Poppins", sans-serif !important;
+    }
+
+    ul>li>a {
+      color: white !important;
+      font-weight: 600px !important;
+      font-size: 14px !important;
+    }
+
+    ul>li>a:hover {
+      color: #4FC3F7 !important;
+      
+    }
+
+    #navbarIcons {
+      cursor: pointer;
+    }
+
+    .my-box:hover {
+      transform: scale(1.05);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .hi {
+      text-shadow: 0 0 10px rgba(82, 224, 235, 0.5);
+      color: gray;
+    }
+    .nav-active {
+      color: #4FC3F7 !important;
+    }
+    .footer {
+    background-color: #111318;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+.footer span {
+    color: #4FC3F7 !important;
+    font-weight: bold;
+}
+
+.footer a {
+    color: #4FC3F7 !important;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+body{
+  animation: fadeIn 0.7s ease-in;
+}
+ @keyframes fadeIn {
+        from {
+        opacity: 0;
+    }
+
+        to {
+        opacity: 1;
+    }
+            
+        }

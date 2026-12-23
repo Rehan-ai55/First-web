@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- nav section start  -->
+  <nav class="navbar navbar-expand-lg bg-dark px-5">
+    <div class="container-fluid">
+      <a class="navbar-brand text-white" href="#">
+        <img src="./images/game.png" alt="Logo" class="img img-fluid" width="150" />
+      </a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 px-5">
+
+          <li class="nav-item">
+            <a class="nav-link nav-active" aria-current="page" href="./home.html">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Games
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item text-dark" href="./shooting.html">Shooting</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item text-dark" href="./racing.html">Racing</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item text-dark" href="./fighting.html">Fighting</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item text-dark" href="./superhero.html">SuperHero</a></li>
+              <hr class="dropdown-divider">
+          </li>
+          <li><a class="dropdown-item text-dark" href="./speacial.html">Special Games</a></li>
+        </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./About.html">About Us</a>
+        </li>
+        </ul>
+      </div>
+      <div class="d-none d-md-block" id="navbarIcons">
+        <img src=".//images/user-icon.png" alt="User Icon" class="img img-fluid" width="23" />
+        &nbsp;
+
+
+      </div>
+    </div>
+  </nav>
+  <!-- nav section end -->
+
+  <!-- slider section start -->
+  <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+        aria-label="Slide 4"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="./baneer/phantom-blade-zero-slide_d6FMcj_1795400746.webp" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="./baneer/warhammer-survivors-slide_FriJXf_1794308478.webp" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="./baneer/star-wars-galactic-racer-slide_NBEeXg_1794547547.webp" class="d-block w-100  " alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="./baneer/slide-Xkb5bXM8CA.webp" class="d-block w-100  " alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!-- slider section end -->
+
+
+  <!-- Popular Games section start -->
+  <div class="container">
+
+    <div class="row">
+      <h2 class="text-center py-5 mt-2 fw-bold hi">Popular Games</h2>
+    </div>
+    <div class="row justify-content-around">
+      <div class="card p-0 mt-3 my-box" style="width: 18rem;">
+        <img src="./Popular games/Phantom Blade.jpg" class="card-img-top" alt="Phantom Blade">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">Phantom Blade Zero</h5>
+          <p class="card-text">Enter a dark world inspired by Chinese martial arts.
+            Master powerful weapons and deadly fighting techniques.
+            Fight enemies in stylish, fast-paced battles.</p>
+        </div>
+      </div>
+
+      <div class="card p-0 mt-3 my-box" style="width: 18rem; ">
+        <img src="./Popular games/RDR2.jpg" class="card-img-top" alt="RDR2">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">Red Dead Redemption 2</h5>
+          <p class="card-text">Explore the beautiful and dangerous Wild West.
+            Live the life of an outlaw with Arthur Morgan.
+            Experience an unforgettable story of loyalty and survival.</p>
+        </div>
+
+      </div>
+      <div class="card p-0 mt-3 my-box" style="width: 18rem;">
+        <img src="./Popular games/Cod4.jpg" class="card-img-top" alt="Call of Duty Modern Warfare 4">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">Call of Duty Modern Warfare 4</h5>
+          <p class="card-text">Experience intense military combat and explosive battles.
+            Fight alongside your squad in thrilling missions.
+            Prepare for an action-packed battlefield experience.</p>
+        </div>
+      </div>
+      <div class="card  p-0  mt-4 my-box " style="width: 18rem;">
+        <img src="./Popular games/The Witcher.jpg" class="card-img-top" alt="The Witcher">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">The Witcher 3</h5>
+          <p class="card-text">Enter a vast fantasy world filled with monsters.
+            Play as Geralt, a professional monster hunter.
+            Discover an epic story full of adventure and choices.</p>
+        </div>
+      </div>
+      <div class="card  p-0  mt-4 my-box " style="width: 18rem;">
+        <img src="./Popular games/Black Myth Woukong.jpg" class="card-img-top" alt="Black Myth Woukong">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">Black Myth Woukong</h5>
+          <p class="card-text">Step into a mythical world inspired by Chinese legends.
+            Play as the legendary Monkey King.
+            Fight powerful creatures using magical abilities.</p>
+        </div>
+      </div>
+      <div class="card  p-0  mt-4 my-box " style="width: 18rem;">
+        <img src="./Popular games/GTa.jpg" class="card-img-top" alt="GTAV">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">Grand Theft Auto V</h5>
+          <p class="card-text">Explore the massive open world of Los Santos.
+            Experience crime, action, and thrilling heists.
+            Switch between three unique characters.</p>
+        </div>
+      </div>
+      <div class="card  p-0  mt-4 my-box " style="width: 18rem;">
+        <img src="./Popular games/Ghost Of Thushima.jpg" class="card-img-top" alt="Ghost of Tsushima">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">Ghost of Tsushima</h5>
+          <p class="card-text">Immerse yourself in the world of feudal Japan.
+            Play as Jin Sakai, a samurai on a quest for vengeance.
+            Master the art of combat and explore a vast open world.</p>
+        </div>
+      </div>
+      <div class="card  p-0  mt-4 my-box " style="width: 18rem;">
+        <img src="./Popular games/GOW.jpg" class="card-img-top" alt="God of War">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">God of War</h5>
+          <p class="card-text">Embark on an epic journey through Norse mythology.
+            Battle fearsome creatures and face powerful gods.
+            Experience a gripping story filled with action and emotion.</p>
+        </div>
+      </div>
+      <div class="card  p-0  mt-4 my-box " style="width: 18rem;">
+        <img src="./Popular games/Cyberpunk 2077.jpg" class="card-img-top" alt="Cyberpunk 2077">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">Cyberpunk 2077</h5>
+          <p class="card-text">Immerse yourself in the neon-lit streets of Night City.
+            Play as V, a mercenary with unique skills and abilities.
+            Make choices that shape the story and its outcome.</p>
+        </div>
+      </div>
+      <div class="card  p-0  mt-4 my-box " style="width: 18rem;">
+        <img src="./Popular games/Elden Ring.jpg" class="card-img-top" alt="Elden Ring">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">Elden Ring</h5>
+          <p class="card-text">Enter the Lands Between in this action-RPG from the creators of Dark Souls.
+            Embark on a journey through a vast open world filled with danger and wonder.
+            Conquer challenging bosses and uncover the secrets of the Elden Ring.</p>
+        </div>
+      </div>
+      <div class="card  p-0  mt-4 my-box " style="width: 18rem;">
+        <img src="./Popular games/Sekiro Shadow Die Twice.jpg" class="card-img-top" alt="Sekiro: Shadows Die Twice">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">Sekiro: Shadows Die Twice</h5>
+          <p class="card-text">Experience the intense and unforgiving world of feudal Japan.
+            Play as a shinobi on a quest for vengeance.
+            Master the art of combat and face challenging enemies.</p>
+        </div>
+      </div>
+      <div class="card  p-0  mt-4 my-box " style="width: 18rem;">
+        <img src="./Popular games/UNCHARTED Legacy of Thieves Collection.jpg" class="card-img-top"
+          alt="UNCHARTED: Legacy of Thieves Collection">
+        <div class="card-body bg-dark-subtle">
+          <h5 class="card-title fw-bold text-primary">UNCHARTED: Legacy of Thieves Collection</h5>
+          <p class="card-text">Embark on an epic adventure through the world of UNCHARTED.
+            Experience thrilling heists and uncover ancient secrets.
+            Play as Nathan Drake and his companions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Popular Games section end -->
+
+
+  <!-- faq section start -->
+<div class="container ">
+  <h2 class="text-center py-5 mt-1 fw-bold hi">Frequently Asked Questions</h2>
+  <div class="accordion  mt-2 " id="accordionExample">
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+          aria-expanded="true" aria-controls="collapseOne">
+          What is Game Verse?
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+        <div class="accordion-body bg-primary-subtle">
+          <strong>Game Verse</strong> is a gaming website designed for game lovers. It allows users to explore different games, discover new titles and browse various gaming categories in one place.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+          aria-expanded="false" aria-controls="collapseTwo">
+          What types of games can I find on Game Verse?
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body  bg-primary-subtle">
+          <strong>Game Verse</strong> features a variety of gaming genres, including Action, Adventure, Racing, Fighting, Shooter and Superhero games. Users can explore different categories according to their interests.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+          data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+          How can I explore different games on Game Verse?
+        </button>
+      </h2>
+      <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body  bg-primary-subtle">
+         In <strong>Game Verse</strong> You can explore games by browsing through the different sections and categories available on the website. Each game card displays an image and title to help you identify your favorite games.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour"aria-expanded="false" aria-controls="collapseFour">
+          Does Game Verse feature upcoming games?
+        </button>
+      </h2>
+      <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body  bg-primary-subtle">
+          Yes, <strong>Game Verse</strong> includes an Upcoming Games section where users can discover titles of games that are expected to release in the future.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive"aria-expanded="false" aria-controls="collapseFive">
+          What information is available about each game?
+        </button>
+      </h2>
+      <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body  bg-primary-subtle">
+          Currently, <strong>Game Verse</strong> displays game images and their titles through attractive cards. This makes it easier for visitors to browse and recognize different games.  
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix"aria-expanded="false" aria-controls="collapseSix">
+         Is Game Verse free to browse?
+        </button>
+      </h2>
+      <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body  bg-primary-subtle">
+          Yes, <strong>Game Verse</strong> is free to explore. Visitors can browse different gaming categories, view game cards and discover various game titles without creating an account.
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  <!-- faq section end -->
+
+
+  <!-- footer section start -->
+  <footer class="footer">
+    <p>© 2026 Game Verse | All Rights Reserved.</p>
+    <p>Designed by <span>Rehan</span></p>
+    <p>Instagram: <a href="https://www.instagram.com/rehanarain35/" target="_blank">Follow Me</a></p>
+  </footer>
+  <!-- footer section end  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
